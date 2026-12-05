@@ -1,15 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7b6ef6&height=200&section=header&text=MD%20Habibullah%20Mahmud&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Python%20Enthusiast%20%7C%20Cybersecurity%20Curious&descAlignY=58&descSize=16&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7b6ef6,100:2dd4bf&height=220&section=header&text=MD%20Habibullah%20Mahmud&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20Builder%20%E2%80%A2%20Cybersecurity%20Enthusiast&descAlignY=57&descSize=17&animation=fadeIn" alt="MD Habibullah Mahmud" />
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=500&lines=Building+scalable+web+applications+%F0%9F%9A%80;Exploring+AI+%2F+ML+%26+Cybersecurity+%F0%9F%94%92;Open+to+collaborations+%26+opportunities+%F0%9F%A4%9D)](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3000&pause=900&color=2DD4BF&center=true&vCenter=true&width=620&lines=Building+AI-enabled+web+platforms;Red+Team+Operations+%26+Penetration+Testing;National-level+hackathon+competitor;Python+%7C+Django+%7C+React+%7C+Next.js" alt="Typing animation" /></a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mdhabibullahmahmud.work-7b6ef6?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://www.mdhabibullahmahmud.work/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-habibullah-mahmud-2423841a5/)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20Touch-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdhabibullahmahmudncs13@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-171515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mdhabibullahmahmudncs13)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7b6ef6?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://www.mdhabibullahmahmud.work/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-habibullah-mahmud-2423841a5/)
+[![Email](https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:habibullah47642@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mdhabibullahmahmudncs13)
+
+<img src="https://komarev.com/ghpvc/?username=mdhabibullahmahmudncs13&color=7b6ef6&style=flat-square&label=Profile+Views" alt="Profile views" />
 
 </div>
 
@@ -17,100 +19,124 @@
 
 ## 👨‍💻 About Me
 
+Full-stack developer and cybersecurity enthusiast pursuing a **B.Sc. in CSE at NITER**. I build AI-enabled web platforms, conduct red-team operations, and deliver end-to-end solutions with **Python, Django, React.js and Next.js**.
+
 ```python
 class Developer:
     name       = "MD Habibullah Mahmud"
-    location   = "Dhaka, Bangladesh 🇧🇩"
-    university = "NITER — B.Sc. in Computer Science & Engineering"
-    focus      = ["Full-Stack Dev", "Python", "AI/ML", "Cybersecurity"]
-    currently  = "Building scalable web apps & exploring AI/ML"
+    location   = "Mirpur, Dhaka, Bangladesh 🇧🇩"
+    university = "NITER — B.Sc. in CSE (2023 – 2027)"
+    focus      = ["Full-Stack", "AI/ML", "Cybersecurity"]
+    languages  = {"Bangla": "Native", "English": "Fluent"}
     open_to    = ["Freelance", "Internships", "Open Source", "Startups"]
 ```
-
-I believe in **clean code**, **scalable architecture**, and **continuous learning**. I enjoy building things that solve real problems — from competitive quiz platforms to full-featured portfolio systems.
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Frontend**
+<div align="center">
 
-![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,java,bash" alt="Python, JavaScript, TypeScript, C, C++, Java, Bash" />
 
-**Backend**
+**Frameworks & Libraries**<br/>
+<img src="https://skillicons.dev/icons?i=django,fastapi,react,nextjs,svelte,tailwind" alt="Django, FastAPI, React, Next.js, Svelte, Tailwind CSS" />
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/Django%20REST-A30000?style=flat-square&logo=django&logoColor=white)
+**Databases & Infrastructure**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite,docker,nginx,appwrite,sentry" alt="PostgreSQL, MongoDB, Redis, SQLite, Docker, Nginx, Appwrite, Sentry" />
 
-**Database & DevOps**
+**Tools & Platforms**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vim,linux,debian" alt="Git, GitHub, VS Code, Vim, Linux, Debian" />
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+</div>
 
-**Deployment**
-
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+| 🤖 AI / ML | 🔒 Cybersecurity |
+|---|---|
+| Ollama · OpenRouter · ChromaDB · LangChain-style RAG · WebSocket · WebRTC | Red Team Operations · Penetration Testing · OSINT · Threat Emulation |
 
 ---
 
-## 🏆 Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🎓 Education Exam System
-> Dig The Data 3.0 — NITER Computer Club
+### 📈 BAPARIX
+**AI-Powered Business Intelligence Platform**
 
-![Status](https://img.shields.io/badge/Status-Live%20%26%20In%20Use-4ade80?style=flat-square)
+🥈 *Runner-Up, Infinity AI BuildFest 2026*
 
-A comprehensive event & exam management platform for competitive quiz competitions.
+- Product sourcing across 6 marketplaces
+- Business blueprints with 12-month projections (Qwen2.5-7b + cloud models)
+- AES-256 encrypted finance tracking, RBAC, Bengali/English UI
 
-**Highlights:**
-- 👥 Team-based quiz competitions
-- 📊 Real-time leaderboards & scoring
-- 🎯 Dynamic question management
-- 💡 Hint request system
-- 📈 Performance analytics
+`Next.js 14` `TypeScript` `FastAPI` `PostgreSQL` `MongoDB` `Ollama` `Docker`
 
-![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/-DRF-A30000?style=flat-square&logo=django&logoColor=white)
-![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-[**View Repository →**](https://github.com/mdhabibullahmahmudncs13/education-exam-system)
+[**🌐 Visit →**](https://xenovariants.me)
 
 </td>
 <td width="50%" valign="top">
 
+### 📚 ShikkhaSathi
+**Adaptive Learning Platform for Bangladesh**
+
+🎯 *Grades 6–12*
+
+- RAG system built on NCTB curriculum embeddings
+- Student, teacher and parent dashboards
+- Offline-first, gamified design
+
+`React 18` `FastAPI` `PostgreSQL` `ChromaDB` `Ollama` `Docker` `WebSocket`
+
+[**📂 Repository →**](https://github.com/mdhabibullahmahmudncs13/ShikkhaSathi)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏫 UniHub
+**University Management System**
+
+⚡ *NEOFETCH Hackathon, Inventious 4.1*
+
+- Academics, dining and navigation
+- Transportation modules
+- Real-time communication
+
+`Django` `Python` `SQLite3` `WebSocket` `HTML5/CSS3`
+
+[**📂 Repository →**](https://github.com/mdjobayerarafat/university_app)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 Dig The Data 3.0
+**Exam & Event Management System**
+
+🏛️ *University-level competitions*
+
+- Quiz and scoring system
+- Hint tracking
+- Team management
+
+`Django` `Python`
+
+[**📂 Repository →**](https://github.com/mdhabibullahmahmudncs13/digthedata)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 ### 💼 Personal Portfolio
-> SvelteKit + Django Full-Stack App
+Full-stack portfolio with CMS, JWT-secured admin panel, Markdown blog and file uploads.
 
-![Status](https://img.shields.io/badge/Status-Live-4ade80?style=flat-square)
+`SvelteKit` `Django` `PostgreSQL`
 
-Modern, responsive portfolio with full CMS and secure admin panel.
-
-**Highlights:**
-- 🔐 JWT authentication & admin panel
-- 📝 Blog system with Markdown support
-- 💬 Contact form with message storage
-- 📤 File upload (images, videos, PDFs)
-- 🎨 Fully responsive design
-
-![SvelteKit](https://img.shields.io/badge/-SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-
-[**Repository →**](https://github.com/mdhabibullahmahmudncs13/portfolio-svelte-django) · [**Live Site →**](https://www.mdhabibullahmahmud.work/)
+[**📂 Repository →**](https://github.com/mdhabibullahmahmudncs13/portfolio-svelte-django) · [**🌐 Live Site →**](https://www.mdhabibullahmahmud.work/)
 
 </td>
 </tr>
@@ -118,66 +144,62 @@ Modern, responsive portfolio with full CMS and secure admin panel.
 
 ---
 
-## 💼 Experience
+## 🏆 Achievements
 
-**📊 Digital Marketing Intern** — *Aurora Innovative*
-`Aug 2023 – Jan 2024` · Dhaka, Bangladesh
+| | Achievement | Organizer / Event | Date |
+|:-:|---|---|:-:|
+| 🥈 | **Runner-Up**, E-commerce Category | Infinity AI BuildFest, CloudCamp Bangladesh | Jun 2026 |
+| 🤖 | **National Finalist**, Top 22 of 400+ teams | AI Build-a-thon, MillionX Bangladesh | Jan 2026 |
+| 🧩 | **Top 50 Finalist** | Micro-Ops Hackathon, CUET CSE Fest | Dec 2025 |
+| 🚀 | **Galactic Problem Solver** | NASA International Space Apps Challenge | Dec 2025 |
+| 🌍 | **National Finalist** | Innovation World Cup Bangladesh 2026 | Nov 2025 |
+| 🔟 | **10th Position** | NEOFETCH Hackathon, MIST Innovation Club | Mar 2025 |
 
-- Designed & implemented digital marketing strategies
-- Optimized SEO across 15+ web properties
-- Managed social media campaigns & content creation
-- Increased organic traffic by **40%+**
-- Conducted market research & competitor analysis
+---
+
+## 📜 Certifications
+
+**Red Team Leaders (2025–2026)**<br/>
+![CRTOM](https://img.shields.io/badge/CRTOM-Red_Team_Operations_Management-b91c1c?style=flat-square)
+![CAISR](https://img.shields.io/badge/CAISR-AI_Security_%26_Risk-7b6ef6?style=flat-square)
+![CCEP](https://img.shields.io/badge/CCEP-Cybersecurity_Educator_Professional-0f766e?style=flat-square)
+
+**Development**<br/>
+![HackerRank](https://img.shields.io/badge/HackerRank-Software_Engineer_(Nov_2025)-00EA64?style=flat-square&logo=hackerrank&logoColor=black)
+![Scrimba](https://img.shields.io/badge/Scrimba-Fullstack_%26_AI_Engineer_Paths_(Jun_2025)-2B283A?style=flat-square&logo=scrimba&logoColor=white)
+
+---
+
+## 💼 Experience & Leadership
+
+### 🤖 NITER Computer Club (NCC) · `Apr 2025 – Present`
+**Asst. Organizing Secretary & Senior Executive, Robotics Segment**
+- Lead robotics segment activities and mentoring for the 2026–27 executive panel
+- Previously Jr. Organizing Secretary & Jr. Executive, Robotics Segment *(Apr 2025 – Jun 2026)*
+
+### 📊 Aurora Innovative · `Aug 2023 – Feb 2024`
+**Digital Marketing Intern**
+- Supported digital campaigns and online marketing operations across client projects
 
 ---
 
 ## 🎓 Education
 
-**🏫 B.Sc. in Computer Science & Engineering**
-National Institute of Textile Engineering and Research *(NITER)*
-`Oct 2023 – Present`
-
-*Data Structures & Algorithms · Web Development · DBMS · Software Engineering · Advanced Python*
+**National Institute of Textile Engineering and Research (NITER)**, Dhaka<br/>
+B.Sc. in Computer Science and Engineering · `2023 – 2027`
 
 ---
 
-## 🎯 Currently Learning
-
-| Area | Topics |
-|------|--------|
-| 🐍 **Advanced Python** | Design patterns, async programming |
-| 🌐 **Full-Stack Dev** | SvelteKit, Django, PostgreSQL |
-| 🤖 **Machine Learning** | TensorFlow, scikit-learn |
-| 🔒 **Cybersecurity** | Penetration testing, ethical hacking |
-| 🚀 **DevOps** | Docker, CI/CD pipelines, cloud deployment |
-| 🏗️ **System Design** | Scalable architectures, microservices |
-
----
-
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=mdhabibullahmahmudncs13&theme=tokyonight&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=7b6ef6&icon_color=2dd4bf&text_color=c9d1d9" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdhabibullahmahmudncs13&theme=tokyonight&layout=compact&hide_border=true&bg_color=0d1117&title_color=7b6ef6&text_color=c9d1d9" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mdhabibullahmahmudncs13&theme=tokyonight&show_icons=true&hide_border=true&bg_color=0d1117&title_color=7b6ef6&icon_color=2dd4bf" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdhabibullahmahmudncs13&theme=tokyonight&layout=compact&hide_border=true&bg_color=0d1117&title_color=7b6ef6" alt="Top languages" />
 
-<br/>
+<img src="https://streak-stats.demolab.com?user=mdhabibullahmahmudncs13&theme=tokyonight&hide_border=true&background=0d1117&ring=7b6ef6&fire=f59e0b&currStreakLabel=2dd4bf" alt="GitHub streak" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mdhabibullahmahmudncs13&theme=tokyonight&hide_border=true&background=0d1117&ring=7b6ef6&fire=f59e0b&currStreakLabel=2dd4bf" />
-
-</div>
-
----
-
-## 🤝 Open to Opportunities
-
-<div align="center">
-
-| 💻 Web Development | 🐍 Python / Django | 🤖 AI / ML Projects |
-|---|---|---|
-| Full-stack, freelance | Backend, API design | ML apps, data science |
-| 🔒 Cybersecurity | 🚀 Startups | 📚 Freelancing |
-| Security tools, CTFs | Scaling tech solutions | Web dev, consulting |
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mdhabibullahmahmudncs13&bg_color=0d1117&color=c9d1d9&line=7b6ef6&point=2dd4bf&area=true&hide_border=true" alt="Contribution graph" />
 
 </div>
 
@@ -187,16 +209,10 @@ National Institute of Textile Engineering and Research *(NITER)*
 
 ### 📬 Let's build something amazing together!
 
-[![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-Visit-7b6ef6?style=for-the-badge)](https://www.mdhabibullahmahmud.work/)
-[![LinkedIn](https://img.shields.io/badge/💼%20LinkedIn-Connect-0077B5?style=for-the-badge)](https://www.linkedin.com/in/md-habibullah-mahmud-2423841a5/)
-[![Email](https://img.shields.io/badge/📧%20Email-Write-ea4335?style=for-the-badge)](mailto:mdhabibullahmahmudncs13@gmail.com)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7b6ef6&height=100&section=footer&animation=fadeIn" />
-
 *⭐ If you find my projects useful, consider giving them a star!*
 
-**Last Updated: March 2026**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7b6ef6,100:2dd4bf&height=110&section=footer" alt="" />
+
+**Last Updated: December 2026**
 
 </div>
